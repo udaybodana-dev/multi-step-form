@@ -38,7 +38,7 @@ A sleek, premium, three-step registration form. This project features a beautifu
 
 ## 📸 Preview
 
-<img src="preview/preview.png" width="100%" alt="Project Preview">
+<img src="preview/preview.png" width="100%" alt="Project Preview"><img src="preview/preview_1.png" width="100%" alt="Project Preview"><img src="preview/preview_2.png" width="100%" alt="Project Preview">
 
 ---
 
