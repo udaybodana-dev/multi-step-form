@@ -2,6 +2,8 @@
 
 A sleek, premium, three-step registration form. This project features a beautiful dark theme UI and seamlessly transitions between steps and updates the progress bar entirely using advanced CSS techniques.
 
+`Documentation Update (2026): Added live deployment link -`  https://udaybodana-dev.github.io/multi-step-form/
+
 ---
 
 ## ✨ Features
